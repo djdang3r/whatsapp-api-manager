@@ -1,0 +1,15 @@
+/vendor/
+/composer.lock
+
+/.env
+/.env.testing
+/.env.*.local
+
+/.phpunit.result.cache
+/.phpunit.cache/
+
+/.idea/
+/.vscode/
+/.omo/
+.DS_Store
+Thumbs.db
