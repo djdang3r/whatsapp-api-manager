@@ -2,7 +2,6 @@
     "$schema": "https://json-schema.org/draft-04/schema#",
     "title": "Composer Package",
     "name": "scriptdevelop/whatsapp-manager",
-    "version": "1.6.0",
     "description": "Paquete para manejo de WhatsApp Business API en Laravel",
     "keywords": [
         "whatsapp",
@@ -15,6 +14,17 @@
     ],
     "type": "library",
     "license": "MIT",
+    "homepage": "https://github.com/djdang3r/whatsapp-api-manager",
+    "authors": [
+        {
+            "name": "Wilfredo Perilla",
+            "email": "wilfredoperilla@gmail.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/djdang3r/whatsapp-api-manager/issues",
+        "source": "https://github.com/djdang3r/whatsapp-api-manager"
+    },
     "require": {
         "php": "^8.2",
         "laravel/framework": "^12.0 || ^13.0",
@@ -45,13 +55,5 @@
                 "Whatsapp": "ScriptDevelop\\WhatsappManager\\Facades\\Whatsapp"
             }
         }
-    },
-    "scripts": {
-        "post-install-cmd": [
-            "ScriptDevelop\\WhatsappManager\\ComposerInstaller::postInstall"
-        ],
-        "post-update-cmd": [
-            "ScriptDevelop\\WhatsappManager\\ComposerInstaller::postUpdate"
-        ]
     }
 }
