@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-26
+
+### Changed
+- Repositorio y empaquetado profesionalizados: se deja de versionar `vendor/`, `composer.lock` y archivos de entorno local; se agrega `.gitattributes` para excluir archivos de desarrollo del paquete distribuido.
+- `composer.json` limpio: se elimina el campo `version` (la versión se deriva de los tags) y se agregan metadatos de autores, homepage y soporte.
+- Documentación corregida: nombre del paquete, avisos de estado y enlaces internos.
+
+### Removed
+- `src/ComposerInstaller.php` y scripts de Composer que no se ejecutan al instalar el paquete como dependencia.
+- Documentos internos obsoletos de la raíz (`NEXT_STEPS.md`, `GOOGLE_REVIEW_REQUEST.md`, `WEBSITE_DISCLAIMERS.md`, `README-web.md`).
+
+### Compatibility
+- Sin cambios de código funcional; cambio compatible hacia atrás.
+
 ## [1.6.0] - 2026-11-11
 
 ### Added
