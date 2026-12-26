@@ -55,7 +55,7 @@
 > 
 > We regret to inform you that our online documentation website has been discontinued due to lack of organizational support and budget constraints. As a result, we have migrated all documentation into this repository to ensure continuity and accessibility.
 >
-> You can find the complete documentation in the `/documentation` folder, available in both English and Spanish. We appreciate your understanding and remain committed to providing quality support through this repository.
+> You can find the documentation in the `/documentation` folder. The Spanish documentation is complete; the English documentation is in progress and links to the Spanish pages where a translation is not yet available. We appreciate your understanding and remain committed to providing quality support through this repository.
 
 ---
 
@@ -65,7 +65,7 @@
 > 
 > Lamentamos informarle que nuestro sitio web de documentación en línea ha sido desactivado debido a limitaciones de apoyo organizativo y presupuestario. Como resultado, hemos migrado toda la documentación a este repositorio para garantizar la continuidad y la accesibilidad.
 >
-> Puede encontrar la documentación completa en la carpeta `/documentation`, disponible en inglés y español. Agradecemos su comprensión y nos comprometemos a continuar brindando soporte de calidad a través de este repositorio.
+> Puede encontrar la documentación en la carpeta `/documentation`. La documentación en español está completa; la documentación en inglés está en progreso y enlaza a las páginas en español cuando aún no hay traducción. Agradecemos su comprensión y nos comprometemos a continuar brindando soporte de calidad a través de este repositorio.
 
 ---
 
@@ -77,11 +77,11 @@
 
 ---
 
-# scriptdevelop/whatsapp-api-manager
+# scriptdevelop/whatsapp-manager
 
 ## Introducción
 
-`@djdang3r/whatsapp-api-manager` es un paquete diseñado para facilitar la integración y gestión de la API de WhatsApp en tus proyectos. Su objetivo es simplificar la comunicación, el envío y la recepción de mensajes, así como la administración de sesiones y contactos a través de una interfaz intuitiva y fácil de usar.
+`scriptdevelop/whatsapp-manager` es un paquete diseñado para facilitar la integración y gestión de la API de WhatsApp en tus proyectos. Su objetivo es simplificar la comunicación, el envío y la recepción de mensajes, así como la administración de sesiones y contactos a través de una interfaz intuitiva y fácil de usar.
 
 ## Descripción
 
@@ -94,7 +94,7 @@ Con este paquete podrás:
 - Integrar tu aplicación o servicio con flujos automatizados de mensajes.
 - Recibir eventos en tiempo real para reaccionar ante mensajes, cambios de estado y notificaciones.
 
-`@djdang3r/whatsapp-api-manager` está pensado para desarrolladores que buscan una solución robusta y flexible para interactuar con WhatsApp de manera eficiente, segura y escalable.
+`scriptdevelop/whatsapp-manager` está pensado para desarrolladores que buscan una solución robusta y flexible para interactuar con WhatsApp de manera eficiente, segura y escalable.
 
 > ## 📢 Políticas de WhatsApp
 >
@@ -104,9 +104,8 @@ Con este paquete podrás:
 > - Revisa periódicamente las actualizaciones de las políticas para evitar inconvenientes.
 
 
-> ## ⚠️ **Advertencia:** ⚠️
-> - Este paquete se encuentra actualmente en versión **alpha**. Esto significa que está en desarrollo activo, puede contener errores y su API está sujeta a cambios importantes.  
-> - Próximamente se lanzará la versión **beta**. Se recomienda no usarlo en entornos de producción por el momento.
+> ## ℹ️ **Estado del paquete:** ℹ️
+> - El paquete se publica con versiones SemVer mediante tags; consulta el [CHANGELOG](CHANGELOG.md) para ver los cambios de cada versión.
 
 ---
 
@@ -292,11 +291,11 @@ Gracias por tu apoyo 💙
 
 ---
 
-# scriptdevelop/whatsapp-api-manager
+# scriptdevelop/whatsapp-manager
 
 ## Introduction
 
-`@djdang3r/whatsapp-api-manager` is a package designed to simplify the integration and management of the WhatsApp API in your projects. Its goal is to streamline communication, message sending and receiving, as well as session and contact management through an intuitive and easy-to-use interface.
+`scriptdevelop/whatsapp-manager` is a package designed to simplify the integration and management of the WhatsApp API in your projects. Its goal is to streamline communication, message sending and receiving, as well as session and contact management through an intuitive and easy-to-use interface.
 
 ## Description
 
@@ -309,7 +308,7 @@ With this package you can:
 - Integrate your application or service with automated messaging flows
 - Receive real-time events to react to messages, status changes, and notifications
 
-`@djdang3r/whatsapp-api-manager` is designed for developers looking for a robust and flexible solution to interact with WhatsApp efficiently, securely, and scalably.
+`scriptdevelop/whatsapp-manager` is designed for developers looking for a robust and flexible solution to interact with WhatsApp efficiently, securely, and scalably.
 
 > ## 📢 WhatsApp Policies
 >
@@ -318,16 +317,17 @@ With this package you can:
 > - Misuse may result in account suspension or legal action by WhatsApp.
 > - Regularly review policy updates to avoid issues.
 
-> ## ⚠️ **Warning:** ⚠️
-> - This package is currently in **alpha** version. This means it's under active development, may contain bugs, and its API is subject to significant changes.
-> - The **beta** version will be released soon. It's not recommended for production environments at this time.
+> ## ℹ️ **Package status:** ℹ️
+> - The package is released with SemVer versions through tags; see the [CHANGELOG](CHANGELOG.md) for the changes in each version.
 
 ---
 
 ## Documentation
 
 ## 📚 Table of Contents
-<a href="documentation/en/01-installation.md" title="English Documentation">
+> ℹ️ English documentation is in progress. Entries marked (ES) link to the Spanish version.
+
+<a href="documentation/en/01-install.md" title="English Documentation">
 1. 🚀 Installation
 </a>
 
@@ -368,8 +368,8 @@ With this package you can:
    - Integrated webhooks
    - Supported event types
 
-<a href="documentation/en/06-webhook.md" title="English Documentation">
-6. 🧪 Webhook
+<a href="documentation/es/06-webhook.md" title="Documentación en español (English translation pending)">
+6. 🧪 Webhook (ES)
 </a>
 
    - Webhook configuration

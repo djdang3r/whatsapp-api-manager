@@ -23,7 +23,9 @@ LARAVEL WhatsApp Manager
 ## Documentation
 
 ## 📚 Table of Contents
-<a href="01-instalacion.md" title="Documentation in Spanish">
+> ℹ️ English documentation is in progress. Entries marked (ES) link to the Spanish version.
+
+<a href="01-install.md" title="English documentation">
 1. 🚀 Installation
 </a>
 
@@ -31,7 +33,7 @@ LARAVEL WhatsApp Manager
    - Initial setup
    - Migrations
 
-<a href="02-config-api.md" title="Documentation in Spanish">
+<a href="02-config-api.md" title="English documentation">
 2. 🧩 API Configuration
 </a>
 
@@ -39,7 +41,7 @@ LARAVEL WhatsApp Manager
    - Webhook setup
    - Phone number management
 
-<a href="03-mensajes.md" title="Documentation in Spanish">
+<a href="03-messages.md" title="English documentation">
 3. 💬 Message Management
 </a>
 
@@ -48,7 +50,7 @@ LARAVEL WhatsApp Manager
    - Message templates
    - Message reception
 
-<a href="04-plantillas.md" title="Documentation in Spanish">
+<a href="04-templates.md" title="English documentation">
 4. 📋 Template Management
 </a>
 
@@ -56,7 +58,7 @@ LARAVEL WhatsApp Manager
    - Sending templates
    - Version management
 
-<a href="05-eventos.md" title="Documentation in Spanish">
+<a href="05-events.md" title="English documentation">
 5. 📡 Real-time Events
 </a>
 
@@ -64,8 +66,8 @@ LARAVEL WhatsApp Manager
    - Integrated webhooks
    - Supported event types
 
-<a href="06-webhook.md" title="Documentation in Spanish">
-6. 🧪 Webhook
+<a href="../es/06-webhook.md" title="Documentación en español (English translation pending)">
+6. 🧪 Webhook (ES)
 </a>
 
    - Webhook configuration
@@ -91,7 +93,7 @@ If you find this project useful, consider supporting its development:
 
 ## 📄 License
 
-MIT License - See [LICENSE](LICENSE) for details
+MIT License - See [LICENSE](../../LICENSE) for details
 
 <div align="center">
 <sub>WhatsApp Manager Webhook Documentation | 

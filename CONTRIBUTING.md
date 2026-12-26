@@ -39,6 +39,16 @@
 
 ---
 
+## 📦 Política de versiones y releases
+
+- Las versiones estables se publican únicamente mediante tags SemVer `vX.Y.Z` creados por los mantenedores.
+- Los commits en `main` sin tag solo actualizan `dev-main` en Packagist; no publican una versión estable nueva.
+- No crear un tag por cada commit o fix: agrupar los cambios en un release intencional.
+- Antes de crear el tag, actualizar `CHANGELOG.md` (mover `[Unreleased]` a la nueva versión) y verificar que los cambios estén mergeados en `main`.
+- Packagist detecta automáticamente los tags y ramas desde GitHub; la versión publicada se deriva del tag, no del campo `version` de `composer.json`.
+
+---
+
 ## 🙌 ¡Gracias por tu apoyo!
 
 Cada contribución, por pequeña que sea, ayuda a mejorar el proyecto y a la comunidad.  

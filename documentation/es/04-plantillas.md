@@ -1055,4 +1055,4 @@ Si este proyecto te resulta útil, considera apoyar su desarrollo:
 
 ## 📄 Licencia
 
-MIT License - Ver [LICENSE](LICENSE) para más detalles
+MIT License - Ver [LICENSE](../../LICENSE) para más detalles

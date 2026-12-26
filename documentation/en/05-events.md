@@ -4,13 +4,13 @@
 <table>
   <tr>
     <td align="left">
-      <a href="04-plantillas.md" title="Previous section">◄◄ Templates</a>
+      <a href="04-templates.md" title="Previous section">◄◄ Templates</a>
     </td>
     <td align="center">
-      <a href="00-tabla-de-contenido.md" title="Table of contents">▲ Table of contents</a>
+      <a href="00-content.md" title="Table of contents">▲ Table of contents</a>
     </td>
     <td align="right">
-      <a href="06-webhook.md" title="Next section">Webhook ►►</a>
+      <a href="../es/06-webhook.md" title="Documentación en español (English translation pending)">Webhook (ES) ►►</a>
     </td>
   </tr>
 </table>

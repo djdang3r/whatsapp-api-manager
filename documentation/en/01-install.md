@@ -235,4 +235,4 @@ If you find this project useful, consider supporting its development:
 
 ## 📄 License
 
-MIT License - See [LICENSE](LICENSE) for details
+MIT License - See [LICENSE](../../LICENSE) for details

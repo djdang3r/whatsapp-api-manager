@@ -1,6 +1,6 @@
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/djdang3r/whatsapp-api-manager)
 
-![Ejemplo de plantilla de marketing](assets/Whatsapp'Manager.png "Plantilla de Marketing")
+![Ejemplo de plantilla de marketing](../assets/Whatsapp'Manager.png "Plantilla de Marketing")
 
 # WhatsApp Business API Manager for Laravel
 
@@ -26,11 +26,11 @@ LARAVEL WHatsapp Manager
 
 ---
 
-# scriptdevelop/whatsapp-api-manager
+# scriptdevelop/whatsapp-manager
 
 ## Introducción
 
-`@djdang3r/whatsapp-api-manager` es un paquete diseñado para facilitar la integración y gestión de la API de WhatsApp en tus proyectos. Su objetivo es simplificar la comunicación, el envío y la recepción de mensajes, así como la administración de sesiones y contactos a través de una interfaz intuitiva y fácil de usar.
+`scriptdevelop/whatsapp-manager` es un paquete diseñado para facilitar la integración y gestión de la API de WhatsApp en tus proyectos. Su objetivo es simplificar la comunicación, el envío y la recepción de mensajes, así como la administración de sesiones y contactos a través de una interfaz intuitiva y fácil de usar.
 
 ## Descripción
 
@@ -43,7 +43,7 @@ Con este paquete podrás:
 - Integrar tu aplicación o servicio con flujos automatizados de mensajes.
 - Recibir eventos en tiempo real para reaccionar ante mensajes, cambios de estado y notificaciones.
 
-`@djdang3r/whatsapp-api-manager` está pensado para desarrolladores que buscan una solución robusta y flexible para interactuar con WhatsApp de manera eficiente, segura y escalable.
+`scriptdevelop/whatsapp-manager` está pensado para desarrolladores que buscan una solución robusta y flexible para interactuar con WhatsApp de manera eficiente, segura y escalable.
 
 > ## 📢 Políticas de WhatsApp
 >
@@ -53,9 +53,8 @@ Con este paquete podrás:
 > - Revisa periódicamente las actualizaciones de las políticas para evitar inconvenientes.
 
 
-> ## ⚠️ **Advertencia:**  ⚠️
-> - Este paquete se encuentra actualmente en versión **alpha**. Esto significa que está en desarrollo activo, puede contener errores y su API está sujeta a cambios importantes.  
-> - Próximamente se lanzará la versión **beta**. Se recomienda no usarlo en entornos de producción por el momento.
+> ## ℹ️ **Estado del paquete:** ℹ️
+> - El paquete se publica con versiones SemVer mediante tags; consulta el [CHANGELOG](../CHANGELOG.md) para ver los cambios de cada versión.
 
 ---
 
@@ -1398,7 +1397,7 @@ Gracias por tu apoyo 💙
 
     Las plantillas transaccionales son ideales para notificaciones como confirmaciones de pedidos, actualizaciones de envío, etc.
 
-    ![Ejemplo de plantilla de marketing](assets/template_1.png "Plantilla de Marketing")
+    ![Ejemplo de plantilla de marketing](../assets/template_1.png "Plantilla de Marketing")
 
     ```php
     use ScriptDevelop\WhatsappManager\Facades\Whatsapp;
@@ -1425,7 +1424,7 @@ Gracias por tu apoyo 💙
 
     Las plantillas de marketing son útiles para promociones, descuentos y campañas masivas.
 
-    ![Ejemplo de plantilla de marketing](assets/template_2.png "Plantilla de Marketing")
+    ![Ejemplo de plantilla de marketing](../assets/template_2.png "Plantilla de Marketing")
 
     ```php
     use ScriptDevelop\WhatsappManager\Facades\Whatsapp;
@@ -1456,7 +1455,7 @@ Gracias por tu apoyo 💙
 
     Las plantillas de marketing también pueden incluir imágenes en el encabezado para hacerlas más atractivas.
 
-    ![Ejemplo de plantilla de marketing](assets/template_3.png "Plantilla de Marketing")
+    ![Ejemplo de plantilla de marketing](../assets/template_3.png "Plantilla de Marketing")
 
     ```php
     use ScriptDevelop\WhatsappManager\Facades\Whatsapp;
@@ -1486,7 +1485,7 @@ Gracias por tu apoyo 💙
 
     Puedes agregar botones de URL personalizados para redirigir a los usuarios a páginas específicas.
 
-    ![Ejemplo de plantilla de marketing](assets/template_3.png "Plantilla de Marketing")
+    ![Ejemplo de plantilla de marketing](../assets/template_3.png "Plantilla de Marketing")
 
     ```php
     use ScriptDevelop\WhatsappManager\Facades\Whatsapp;
@@ -1517,7 +1516,7 @@ Gracias por tu apoyo 💙
 
     Puedes crear múltiples variaciones de plantillas para diferentes propósitos.
 
-    ![Ejemplo de plantilla de marketing](assets/template_4.png "Plantilla de Marketing")
+    ![Ejemplo de plantilla de marketing](../assets/template_4.png "Plantilla de Marketing")
 
     ```php
         use ScriptDevelop\WhatsappManager\Facades\Whatsapp;
@@ -2430,7 +2429,7 @@ Todas las marcas registradas, marcas de servicio y logotipos utilizados en esta 
 
 ## 📄 Licencia
 
-Este proyecto está bajo la licencia **MIT**. Consulta el archivo [LICENSE](LICENSE) para más detalles.
+Este proyecto está bajo la licencia **MIT**. Consulta el archivo [LICENSE](../LICENSE) para más detalles.
 
 
 
@@ -2480,7 +2479,7 @@ Gracias por tu apoyo 💙
 ---
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/djdang3r/whatsapp-api-manager)
 
-![Ejemplo de plantilla de marketing](assets/Whatsapp'Manager.png "Plantilla de Marketing")
+![Ejemplo de plantilla de marketing](../assets/Whatsapp'Manager.png "Plantilla de Marketing")
 
 # WhatsApp Business API Manager for Laravel
 
@@ -2505,11 +2504,11 @@ LARAVEL WHATSAPP MANAGER
 
 ---
 
-# scriptdevelop/whatsapp-api-manager
+# scriptdevelop/whatsapp-manager
 
 ## Introduction
 
-`@djdang3r/whatsapp-api-manager` is a package designed to facilitate the integration and management of the WhatsApp API in your projects. Its goal is to simplify communication, sending and receiving messages, as well as managing sessions and contacts through an intuitive and easy-to-use interface.
+`scriptdevelop/whatsapp-manager` is a package designed to facilitate the integration and management of the WhatsApp API in your projects. Its goal is to simplify communication, sending and receiving messages, as well as managing sessions and contacts through an intuitive and easy-to-use interface.
 
 ## Description
 
@@ -2522,7 +2521,7 @@ With this package you can:
 - Integrate your application or service with automated message flows
 - Receive real-time events to react to messages, status changes, and notifications
 
-`@djdang3r/whatsapp-api-manager` is designed for developers looking for a robust and flexible solution to interact with WhatsApp efficiently, securely, and scalably.
+`scriptdevelop/whatsapp-manager` is designed for developers looking for a robust and flexible solution to interact with WhatsApp efficiently, securely, and scalably.
 
 > ## 📢 WhatsApp Policies
 >
@@ -2531,9 +2530,8 @@ With this package you can:
 > - Misuse may result in suspension of your account or legal action by WhatsApp.
 > - Periodically review policy updates to avoid issues.
 
-> ## ⚠️ **Warning:** ⚠️
-> - This package is currently in **alpha** version. This means it's under active development, may contain bugs, and its API is subject to significant changes.
-> - The **beta** version will be released soon. It is not recommended for production environments at this time.
+> ## ℹ️ **Package status:** ℹ️
+> - The package is released with SemVer versions through tags; see the [CHANGELOG](../CHANGELOG.md) for the changes in each version.
 
 ---
 
@@ -2544,7 +2542,7 @@ With this package you can:
   - [Main objectives](#introduction)
 - [Description](#description)
   - [Key features](#🚀-key-features)
-  - [Warnings (alpha version)](#⚠️-warning)
+  - [Package status](#ℹ️-package-status)
   - [WhatsApp policies](#📢-whatsapp-policies)
 - [Installation](#🚀-installation)
   - [Prerequisites (WhatsApp API Cloud account)](#you-will-need-a-whatsapp-api-cloud-account)
@@ -3069,7 +3067,7 @@ Thank you for your support 💙
 
     Utility templates are ideal for notifications such as order confirmations, shipping updates, etc.
 
-    ![Utility Template Example](assets/template_1.png "Utility Template Example")
+    ![Utility Template Example](../assets/template_1.png "Utility Template Example")
 
     ```php
     $template = Whatsapp::template()
@@ -3088,7 +3086,7 @@ Thank you for your support 💙
 
     Marketing templates are useful for promotions, discounts, and mass campaigns.
 
-    ![Marketing Template Example](assets/template_2.png "Marketing Template Example")
+    ![Marketing Template Example](../assets/template_2.png "Marketing Template Example")
 
     ```php
     $template = Whatsapp::template()
@@ -3110,7 +3108,7 @@ Thank you for your support 💙
 
     Marketing templates can also include images in the header to make them more attractive.
 
-    ![Marketing Template with Image Example](assets/template_3.png "Marketing Template with Image Example")
+    ![Marketing Template with Image Example](../assets/template_3.png "Marketing Template with Image Example")
 
     ```php
     $imagePath = storage_path('app/public/laravel-whatsapp-manager.png');
@@ -3569,7 +3567,7 @@ All trademarks, service marks, and logos used in this documentation, including "
 
 ## 📄 License
 
-This project is licensed under the **MIT** license. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the **MIT** license. See the [LICENSE](../LICENSE) file for more details.
 
 # 👨‍💻 Support & Contact
 
@@ -3618,7 +3616,7 @@ Thank you for your support 💙
 
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/djdang3r/whatsapp-api-manager)
 
-![Ejemplo de plantilla de marketing](assets/Whatsapp'Manager.png "Plantilla de Marketing")
+![Ejemplo de plantilla de marketing](../assets/Whatsapp'Manager.png "Plantilla de Marketing")
 
 # WhatsApp Business API Manager for Laravel
 

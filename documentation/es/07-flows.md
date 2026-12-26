@@ -8,7 +8,7 @@
       <a href="00-tabla-de-contenido.md" title="Tabla de contenido">▲ Tabla de contenido</a>
     </td>
     <td align="right">
-      <a href="08-ejemplos.md" title="Sección siguiente">Ejemplos ►►</a>
+      <a href="08-qr-codes.md" title="Sección siguiente">Códigos QR ►►</a>
     </td>
   </tr>
 </table>
@@ -316,7 +316,7 @@ EJEMPLO CON JSON
       <a href="00-tabla-de-contenido.md" title="Tabla de contenido">▲ Tabla de contenido</a>
     </td>
     <td align="right">
-      <a href="09-soporte.md" title="Sección siguiente">Soporte ►►</a>
+      <a href="09-gestion-cuenta.md" title="Sección siguiente">Gestión de Cuenta ►►</a>
     </td>
   </tr>
 </table>
@@ -718,7 +718,7 @@ El método publish() cambiará el estado en Meta, actualizará tu base de datos 
 <a href="00-tabla-de-contenido.md" title="Tabla de contenido">▲ Tabla de contenido</a>
 </td>
 <td align="right">
-<a href="08-ejemplos.md" title="Sección siguiente">Ejemplos ►►</a>
+<a href="08-qr-codes.md" title="Sección siguiente">Códigos QR ►►</a>
 </td>
 </tr>
 </table>
